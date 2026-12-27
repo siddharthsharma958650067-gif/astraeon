@@ -1,0 +1,46 @@
+:root {
+  /* Core Cosmic Palette */
+  --color-deep-black: #03040b;
+  --color-midnight-blue: #080d25;
+  --color-nebula-purple: #6d42c8;
+  --color-electric-blue: #478bff;
+  --color-starlight-white: #f4f2ff;
+  --color-gold-accent: #d9b978;
+
+  /* Extended Surface & Text Tokens */
+  --color-void-glass: rgba(8, 13, 37, 0.56);
+  --color-void-glass-strong: rgba(7, 11, 31, 0.78);
+  --color-void-glass-light: rgba(14, 21, 56, 0.42);
+  --color-border-subtle: rgba(244, 242, 255, 0.14);
+  --color-border-glow: rgba(71, 139, 255, 0.45);
+  --color-border-gold: rgba(217, 185, 120, 0.36);
+
+  --color-text-primary: #f4f2ff;
+  --color-text-secondary: rgba(244, 242, 255, 0.76);
+  --color-text-muted: rgba(244, 242, 255, 0.52);
+  --color-danger: #ff7a90;
+
+  /* Typography */
+  --font-serif: 'Cinzel', 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-serif-editorial: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Elevation & Shadows */
+  --shadow-glass:
+    0 24px 70px rgba(3, 4, 11, 0.75),
+    0 0 40px rgba(109, 66, 200, 0.12),
+    inset 0 1px 0 rgba(244, 242, 255, 0.12);
+  --shadow-button-glow:
+    0 0 28px rgba(71, 139, 255, 0.35),
+    0 0 60px rgba(109, 66, 200, 0.22);
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+
+  /* Motion */
+  --ease-cosmic: cubic-bezier(0.22, 1, 0.36, 1);
+}
